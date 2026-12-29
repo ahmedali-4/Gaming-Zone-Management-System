@@ -57,9 +57,17 @@ The Class Demo mode uses separate sample records so it does not affect your real
 Requires Java (JDK 8 or newer).
 
 From the project root:
-```bash
-mkdir -p bin
-javac -encoding UTF-8 -d bin src/gamehub/*.java test/gamehub/GameHubTest.java
-java -cp bin gamehub.Main
 
- 
+    mkdir -p bin
+    javac -encoding UTF-8 -d bin src/gamehub/*.java test/gamehub/GameHubTest.java
+    java -cp bin gamehub.Main
+
+Or open the project in an IDE such as VS Code or Eclipse and run `src/gamehub/Main.java`.
+
+Compiled classes are placed in `bin/`. Runtime session data is saved in `data/gamehub.txt`.
+
+
+
+
+
+
