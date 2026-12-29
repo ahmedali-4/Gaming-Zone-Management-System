@@ -62,9 +62,4 @@ mkdir -p bin
 javac -encoding UTF-8 -d bin src/gamehub/*.java test/gamehub/GameHubTest.java
 java -cp bin gamehub.Main
 
-Or run the packaged JAR:
-java -jar GameHub.jar
-
-Or open the project in an IDE such as VS Code or Eclipse and run src/gamehub/Main.java.
-
-Compiled classes are placed in bin/. Runtime session data is saved in data/gamehub.txt.
+ 
